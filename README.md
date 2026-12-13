@@ -1,0 +1,2 @@
+# mi-dia
+aplicación proyecto 
